@@ -57,6 +57,7 @@
 .app-bb { --app: #5b4ee0; }   /* BabyBeam     — perigrijs-paars */
 .app-wv { --app: #8a6d2f; }   /* WristVault   — goud    */
 .app-bf { --app: #c2189b; }   /* BattleFold   — magenta */
+.app-mx { --app: #1d63c9; }   /* Mixprint     — riso-blauw */
 .app-sw { --app: #3f76a8; }   /* Stillwater   — maanblauw */
 .app-err{ --app: #c2352b; }   /* foutenlijst            */
 
@@ -65,6 +66,7 @@
   .app-bb { --app: #8e83ff; }
   .app-wv { --app: #c9a659; }
   .app-bf { --app: #ff40d9; }
+  .app-mx { --app: #6aa6ff; }
   .app-sw { --app: #8fb3d9; }
   .app-err{ --app: #ff7d72; }
 }
@@ -73,6 +75,7 @@
 .cover .app-bb { --app: #8e83ff; }
 .cover .app-wv { --app: #c9a659; }
 .cover .app-bf { --app: #ff40d9; }
+.cover .app-mx { --app: #6aa6ff; }
 .cover .app-sw { --app: #8fb3d9; }
 
 * { box-sizing: border-box; }
