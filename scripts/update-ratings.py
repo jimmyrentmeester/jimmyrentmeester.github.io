@@ -39,7 +39,7 @@ MARKER = re.compile(r"(<!--rating:(\d+)-->)(.*?)(<!--/rating-->)", re.S)
 def fetch(app_id):
     """(gemiddelde, aantal) voor een app-id, of (None, 0) als er nog niets is."""
     req = urllib.request.Request(
-        LOOKUP.format(app_id), headers={"User-Agent": "jimmyrentmeester.github.io"}
+        LOOKUP.format(app_id), headers={"User-Agent": "jimmyrentmeester.nl"}
     )
     with urllib.request.urlopen(req, timeout=20) as r:
         data = json.load(r)
