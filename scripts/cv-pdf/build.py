@@ -28,7 +28,7 @@ DATA = {
     "nl": {
         "out": "nl/cv/jimmy-rentmeester-cv.pdf",
         "compact": True,
-        "site": "jimmyrentmeester.github.io/nl",
+        "site": "jimmyrentmeester.nl/nl",
         "role": "Lead Productmanager · Coolblue",
         "place": "Tilburg",
         "labels": {"profile": "Profiel", "experience": "Ervaring", "glance": "In het kort",
@@ -64,7 +64,7 @@ DATA = {
               ("WristVault.", "Horlogecollectie bijhouden, sinds juli 2026."),
               ("GRID_BREAKER.", "Reflexspel zonder reclame, sinds juni 2026."),
               ("BattleFold.", "Zeeslag voor iPhone Duo, sinds oktober 2026.")],
-             ("Projectnotities zoals de backlog en een story met acceptatiecriterium staan op ", "jimmyrentmeester.github.io/nl", "https://jimmyrentmeester.github.io/nl/", ".")),
+             ("Projectnotities zoals de backlog en een story met acceptatiecriterium staan op ", "jimmyrentmeester.nl/nl", "https://jimmyrentmeester.nl/nl/", ".")),
             ("2020 – 2022", "Productmanager Gaming", "Coolblue",
              "Eindverantwoordelijk voor het commerciële resultaat en de klantreis van de Gaming-categorie. Bij de lancering van de PlayStation 5 in 2020 (weinig voorraad, veel vraag) werkte ik tegelijk met development, het app-team, marketing, klantenservice en logistiek. Daarna richtte ik een vast proces in voor nieuwe leveringen.",
              ["Groei en klantreizen verbeteren op basis van gedrags-, retour- en reviewdata.",
@@ -85,7 +85,7 @@ DATA = {
     "en": {
         "out": "cv/jimmy-rentmeester-cv-en.pdf",
         "compact": True,  # Engelse tekst is langer; zo blijft het op twee pagina's
-        "site": "jimmyrentmeester.github.io",
+        "site": "jimmyrentmeester.nl",
         "role": "Lead Product Manager · Coolblue",
         "place": "Tilburg, Netherlands",
         "labels": {"profile": "Profile", "experience": "Experience", "glance": "At a glance",
@@ -121,7 +121,7 @@ DATA = {
               ("WristVault.", "Watch collection tracker, since July 2026."),
               ("GRID_BREAKER.", "Reflex game, no ads, since June 2026."),
               ("BattleFold.", "Sea battle for iPhone Duo, since October 2026.")],
-             ("Working notes such as the backlog and a story with an acceptance criterion are on ", "jimmyrentmeester.github.io", "https://jimmyrentmeester.github.io/", ".")),
+             ("Working notes such as the backlog and a story with an acceptance criterion are on ", "jimmyrentmeester.nl", "https://jimmyrentmeester.nl/", ".")),
             ("2020 – 2022", "Product Manager, Gaming", "Coolblue",
              "Fully responsible for the commercial results and the customer journey of the Gaming category. For the PlayStation 5 launch in 2020 (little stock, a lot of demand) I worked with development, the app team, marketing, customer service and logistics at the same time. Afterwards I set up a fixed process for new deliveries.",
              ["Improving growth and customer journeys using behavioural, returns and review data.",
