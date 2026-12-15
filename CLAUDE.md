@@ -12,16 +12,19 @@ of geheimen in. Twijfel je, laat het weg en vraag het de eigenaar.
 - `index.html` (EN, `/`) en `nl/index.html` (NL, `/nl/`): de homepages.
 - `cv/` en `nl/cv/`: cv-pagina's met pdf. `assets/`: gedeelde css, js en beelden.
 - `babybeam/`, `wristvault/`, `gridbreaker/`, `battlefold/`, `mixprint/`: app-pagina's
-  met support en privacy. Ze hebben hun eigen stijl. `stillwater/`: los experiment.
+  met support en privacy, elk in eigen stijl. `stillwater/`: los experiment.
+- Mixprint staat bewust niet op de homepage, in het cv, in `APPS` of in de sitemap; er
+  zijn alleen support en privacy. Een app toevoegen of weghalen alleen na akkoord.
 - `sitemap.xml`, `robots.txt`, `404.html`, `og.jpg`, `og-nl.jpg`.
 - Lokaal bekijken: `python3 -m http.server 4173` (zie `.claude/launch.json`).
-- `gridbreaker/` en `babybeam/` hebben een bronkopie in hun app-repo (`docs/site/`).
-  Die kopieën lopen achter op deze repo. Vergelijk eerst voordat je iets synchroniseert.
+- `gridbreaker/` en `babybeam/` hebben een kopie in hun app-repo (`docs/site/`); houd die
+  gelijk. `deploy_site.sh` in GRID_BREAKER zet die kopie met `--delete` over `gridbreaker/`
+  en pusht naar `main`: een oudere kopie zet de live pagina terug.
+- Het takenbord van deze site staat lokaal op de Mac in `~/.claude/kanban/`, niet hier.
 
 ## Automatische cijfers
-- `app-ratings.yml` draait dagelijks om 06:17 UTC: `scripts/update-ratings.py` haalt
-  ratings uit Apple's publieke lookup-API en schrijft ze tussen `<!--rating:ID-->` en
-  `<!--/rating-->` in beide homepages.
+- `app-ratings.yml` (dagelijks 06:17 UTC): `scripts/update-ratings.py` schrijft ratings uit
+  Apple's lookup-API tussen `<!--rating:ID-->` en `<!--/rating-->` in beide homepages.
 - `app-downloads.yml` draait dagelijks om 06:43 UTC: `scripts/update-downloads.py`
   telt downloads sinds lancering uit de Sales Reports van App Store Connect, houdt het
   totaal bij in `downloads-cache.json` en schrijft het tussen `<!--downloads:ID-->` en
@@ -30,8 +33,8 @@ of geheimen in. Twijfel je, laat het weg en vraag het de eigenaar.
 - Beide pushen direct naar `main`. Zonder API-sleutel in de repo-secrets slaat het
   downloadscript stil over: controleer de peildatum op de site.
 - Pas deze cijfers en markeringen nooit met de hand aan.
-- Nieuwe app op de homepage: id toevoegen aan `APPS` in `update-downloads.py`, rating-
-  en downloadmarkering in beide homepages, en de pagina's in `sitemap.xml`.
+- Nieuwe app op de homepage: id in `APPS` in `update-downloads.py`, rating- en
+  downloadmarkering in beide homepages, en de pagina's in `sitemap.xml`.
 
 ## Cv
 Het cv staat dubbel: in `cv/index.html` en `nl/cv/index.html`, en in `DATA` in
@@ -40,13 +43,10 @@ Het cv staat dubbel: in `cv/index.html` en `nl/cv/index.html`, en in `DATA` in
 (Node en Playwright nodig). Geen adres, telefoonnummer of geboortedatum.
 
 ## Werkafspraken
-- Deze repo en alles erin is openbaar. Geen privé-informatie of geheimen, ook niet in
-  commits en pull requests.
 - Eén taak per thread, met een eigen branch. Op de Mac ook een eigen worktree. Twee
   taken werken nooit tegelijk aan dezelfde bestanden.
 - Werk in de cloud, behalve als iets alleen op de Mac kan.
-- Haal vlak voor het mergen de nieuwste `main` binnen: de dagelijkse cijfers wijzigen
-  de homepages.
+- Haal vlak voor het mergen de nieuwste `main` binnen (dagelijkse cijfers).
 - Wijzig NL en EN altijd samen. Wijzigt het cv, werk dan de HTML, `build.py` en de
   pdf's bij.
 - Bezoekers doen geen verzoeken aan externe diensten: geen trackers, externe
