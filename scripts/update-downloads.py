@@ -76,7 +76,6 @@ APPS = {
     "6779888720": "GRID_BREAKER",
     "6792535679": "WristVault",
     "6822167409": "BattleFold",
-    "6814754625": "Mixprint",
 }
 
 # Startdatum voor de allereerste run (lege cache): ruim vóór de vroegste
