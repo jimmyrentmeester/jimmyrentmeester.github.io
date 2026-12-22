@@ -14,7 +14,7 @@ of geheimen in. Twijfel je, laat het weg en vraag het de eigenaar.
 - `babybeam/`, `wristvault/`, `gridbreaker/`, `battlefold/`, `mixprint/`: app-pagina's
   met support en privacy, elk in eigen stijl. `stillwater/`: los experiment.
 - Mixprint staat bewust niet op de homepage, in het cv, in `APPS` of in de sitemap; er
-  zijn alleen support en privacy. Een app toevoegen of weghalen alleen na akkoord.
+  is alleen een productpagina met support en privacy. Een app toevoegen of weghalen alleen na akkoord.
 - `sitemap.xml`, `robots.txt`, `404.html`, `og.jpg`, `og-nl.jpg`.
 - `CNAME`: eigen domein jimmyrentmeester.nl (DNS bij Cloudflare, alleen DNS, geen proxy). Absolute URL's gebruiken dat domein. Uitzondering: `babybeam/` en `gridbreaker/` tot hun app-repo's zijn bijgewerkt.
 - Lokaal bekijken: `python3 -m http.server 4173` (zie `.claude/launch.json`).
