@@ -53,7 +53,7 @@
    donkerder (leesbaar op papier), in donkere modus het neon uit de app
    zelf. Binnen de cover altijd de heldere variant — die is altijd zwart.
    ─────────────────────────────────────────────────────────────── */
-.app-gb { --app: #0d93a6; }   /* GRID_BREAKER — cyaan   */
+.app-gb { --app: #0a7383; }   /* GRID_BREAKER — cyaan   */
 .app-bb { --app: #5b4ee0; }   /* BabyBeam     — perigrijs-paars */
 .app-wv { --app: #8a6d2f; }   /* WristVault   — goud    */
 .app-bf { --app: #c2189b; }   /* BattleFold   — magenta */
@@ -125,7 +125,7 @@ body {
 }
 .langswitch a, .langswitch span {
   padding: .35rem .65rem; border-radius: 999px; text-decoration: none;
-  color: color-mix(in srgb, var(--moon) 45%, transparent);
+  color: color-mix(in srgb, var(--moon) 60%, transparent);
   transition: color .2s, background .2s, border-color .2s;
   border: 1px solid transparent;
 }
