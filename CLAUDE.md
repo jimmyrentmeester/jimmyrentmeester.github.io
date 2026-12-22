@@ -16,7 +16,7 @@ of geheimen in. Twijfel je, laat het weg en vraag het de eigenaar.
 - Mixprint staat bewust niet op de homepage, in het cv, in `APPS` of in de sitemap; er
   is alleen een productpagina met support en privacy. Een app toevoegen of weghalen alleen na akkoord.
 - `sitemap.xml`, `robots.txt`, `404.html`, `og.jpg`, `og-nl.jpg`.
-- `CNAME`: eigen domein jimmyrentmeester.nl (DNS bij Cloudflare, alleen DNS, geen proxy). Absolute URL's gebruiken dat domein. Uitzondering: `babybeam/` en `gridbreaker/` tot hun app-repo's zijn bijgewerkt.
+- `CNAME`: eigen domein jimmyrentmeester.nl (DNS bij Cloudflare, alleen DNS, geen proxy). Absolute URL's gebruiken dat domein.
 - Lokaal bekijken: `python3 -m http.server 4173` (zie `.claude/launch.json`).
 - `gridbreaker/` en `babybeam/` hebben een kopie in hun app-repo (`docs/site/`); houd die
   gelijk. `deploy_site.sh` in GRID_BREAKER zet die kopie met `--delete` over `gridbreaker/`
